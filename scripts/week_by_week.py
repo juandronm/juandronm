@@ -29,20 +29,20 @@ LEFT, LINE_TOP, LINE_BOTTOM, GRID_TOP = 40, 78, 170, 186
 W = LEFT * 2 + 53 * STEP - GAP  # 53 week columns, equal side margins
 
 
-def fetch(user):
+def fetch(user, query=QUERY):
     token = os.environ.get("GH_PAT") or os.environ.get("GITHUB_TOKEN")
     if not token:
         sys.exit("Set GITHUB_TOKEN (or GH_PAT).")
     req = urllib.request.Request(
         "https://api.github.com/graphql",
-        data=json.dumps({"query": QUERY, "variables": {"login": user}}).encode(),
+        data=json.dumps({"query": query, "variables": {"login": user}}).encode(),
         headers={"Authorization": f"bearer {token}", "Content-Type": "application/json"},
     )
     with urllib.request.urlopen(req, timeout=30) as r:
         body = json.load(r)
     if "errors" in body:
         sys.exit(f"GraphQL error: {body['errors']}")
-    return body["data"]["user"]["contributionsCollection"]["contributionCalendar"]
+    return body["data"]["user"]
 
 
 def fmt(date):
@@ -108,7 +108,7 @@ def render(cal, t):
 
 
 def main():
-    cal = fetch(USER)
+    cal = fetch(USER)["contributionsCollection"]["contributionCalendar"]
     OUT.mkdir(exist_ok=True)
     for name, theme in THEMES.items():
         svg, totals, peak_i = render(cal, theme)

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="168" viewBox="0 0 495 168" font-family="'Segoe UI',Ubuntu,sans-serif" font-size="14">
+<rect width="495" height="168" rx="4.5" fill="#0D1117"/>
+<text x="25" y="36" fill="#00C9A7" font-size="18" font-weight="600">Top Languages</text>
+<clipPath id="b"><rect x="25" y="54" width="445" height="10" rx="5"/></clipPath>
+<g clip-path="url(#b)"><rect x="25.00" y="54" width="137.41" height="10" fill="#f34b7d"/><rect x="162.41" y="54" width="134.48" height="10" fill="#555555"/><rect x="296.89" y="54" width="74.00" height="10" fill="#3572A5"/><rect x="370.89" y="54" width="56.40" height="10" fill="#DA3434"/><rect x="427.29" y="54" width="22.10" height="10" fill="#b07219"/><rect x="449.38" y="54" width="20.62" height="10" fill="#3178c6"/></g>
+<circle cx="30" cy="87" r="5" fill="#f34b7d"/><text x="43" y="92" fill="#e6edf3">C++ <tspan fill="#8b949e">30.9%</tspan></text>
+<circle cx="260" cy="87" r="5" fill="#555555"/><text x="273" y="92" fill="#e6edf3">C <tspan fill="#8b949e">30.2%</tspan></text>
+<circle cx="30" cy="113" r="5" fill="#3572A5"/><text x="43" y="118" fill="#e6edf3">Python <tspan fill="#8b949e">16.6%</tspan></text>
+<circle cx="260" cy="113" r="5" fill="#DA3434"/><text x="273" y="118" fill="#e6edf3">CMake <tspan fill="#8b949e">12.7%</tspan></text>
+<circle cx="30" cy="139" r="5" fill="#b07219"/><text x="43" y="144" fill="#e6edf3">Java <tspan fill="#8b949e">5.0%</tspan></text>
+<circle cx="260" cy="139" r="5" fill="#3178c6"/><text x="273" y="144" fill="#e6edf3">TypeScript <tspan fill="#8b949e">4.6%</tspan></text>
+</svg>

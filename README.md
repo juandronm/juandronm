@@ -134,10 +134,10 @@ A Pokémon-style 2D game built in JavaFX — sprite-based movement, battle syste
 <table align="center">
 <tr>
 <td valign="top" width="49%">
-  <img src="https://ghstats.dev/api/card?username=juandronm&show_icons=true&theme=merko&hide_border=true&title_color=00C9A7&icon_color=00C9A7" alt="GitHub Stats" width="100%" />
+  <img src="./assets/stats.svg" alt="GitHub Stats" width="100%" />
 </td>
 <td valign="top" width="42%">
-  <img src="https://ghstats.dev/api/langs?username=juandronm&layout=bar&theme=merko&hide_border=true" alt="Top Languages" width="100%" />
+  <img src="./assets/langs.svg" alt="Top Languages" width="100%" />
   <img src="./assets/streak.svg" alt="GitHub Streak Stats" width="100%" />
 </td>
 </tr>
