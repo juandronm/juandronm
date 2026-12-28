@@ -2,7 +2,7 @@
 <rect width="495" height="195" rx="4.5" fill="#0D1117"/>
 <text x="25" y="36" fill="#00C9A7" font-size="18" font-weight="600">GitHub Stats</text>
 <text x="25" y="68" fill="#8b949e">Total stars</text><text x="470" y="68" text-anchor="end" font-weight="600" fill="#e6edf3">1</text>
-<text x="25" y="94" fill="#8b949e">Commits (last year)</text><text x="470" y="94" text-anchor="end" font-weight="600" fill="#e6edf3">466</text>
+<text x="25" y="94" fill="#8b949e">Commits (last year)</text><text x="470" y="94" text-anchor="end" font-weight="600" fill="#e6edf3">459</text>
 <text x="25" y="120" fill="#8b949e">Pull requests</text><text x="470" y="120" text-anchor="end" font-weight="600" fill="#e6edf3">161</text>
 <text x="25" y="146" fill="#8b949e">Issues</text><text x="470" y="146" text-anchor="end" font-weight="600" fill="#e6edf3">0</text>
 <text x="25" y="172" fill="#8b949e">Contributed to (repos)</text><text x="470" y="172" text-anchor="end" font-weight="600" fill="#e6edf3">6</text>
